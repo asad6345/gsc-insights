@@ -1,0 +1,9 @@
+Query,Page,Clicks,Impressions,CTR,Position
+technical seo audit,https://example.com/audit,40,"2,000",2%,8.2
+technical seo checklist,https://example.com/checklist,30,900,3.33%,6.1
+technical seo checklist,https://example.com/blog/checklist,10,600,1.67%,9.4
+log file analysis,https://example.com/logs,100,1000,10%,3.1
+hreflang guide,https://example.com/hreflang,90,1000,9%,3.2
+schema markup,https://example.com/schema,110,1000,11%,2.9
+redirect map,https://example.com/redirects,95,1000,9.5%,3
+crawl budget,https://example.com/crawl,20,1000,2%,3.3
